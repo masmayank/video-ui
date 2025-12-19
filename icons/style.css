@@ -1,0 +1,156 @@
+@font-face {
+  font-family: 'icomoon';
+  src:  url('../fonts/icomoon.eot?nnffxa');
+  src:  url('../fonts/icomoon.eot?nnffxa#iefix') format('embedded-opentype'),
+    url('../fonts/icomoon.ttf?nnffxa') format('truetype'),
+    url('../fonts/icomoon.woff?nnffxa') format('woff'),
+    url('../fonts/icomoon.svg?nnffxa#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-callend:before {
+  content: "\e914";
+}
+.icon-share:before {
+  content: "\e915";
+}
+.icon-hand:before {
+  content: "\e912";
+}
+.icon-film-2:before {
+  content: "\e900";
+}
+.icon-bin:before {
+  content: "\e901";
+  color: #474747;
+}
+.icon-edit-1:before {
+  content: "\e902";
+  color: #474747;
+}
+.icon-eye:before {
+  content: "\e903";
+  color: #474747;
+}
+.icon-Group-200:before {
+  content: "\e904";
+  color: #bbb;
+}
+.icon-Group-202:before {
+  content: "\e905";
+  color: #474747;
+}
+.icon-Group-216:before {
+  content: "\e906";
+  color: #474747;
+}
+.icon-Group-244:before {
+  content: "\e907";
+  color: #474747;
+}
+.icon-Group-372:before {
+  content: "\e908";
+  color: #474747;
+}
+.icon-Group-2305:before {
+  content: "\e909";
+  color: #474747;
+}
+.icon-Group-2309:before {
+  content: "\e90a";
+  color: #474747;
+}
+.icon-Group-2311:before {
+  content: "\e90b";
+  color: #474747;
+}
+.icon-Group-2312:before {
+  content: "\e90c";
+  color: #474747;
+}
+.icon-Group-2316:before {
+  content: "\e90d";
+  color: #474747;
+}
+.icon-Group-2317:before {
+  content: "\e90e";
+  color: #474747;
+}
+.icon-home:before {
+  content: "\e90f";
+  color: #474747;
+}
+.icon-log:before {
+  content: "\e910";
+  color: #474747;
+}
+.icon-pinch:before {
+  content: "\e911";
+  color: #474747;
+}
+.icon-tack:before {
+  content: "\e913";
+  color: #474747;
+}
+.icon-plus:before {
+  content: "\f067";
+}
+.icon-close:before {
+  content: "\f00d";
+}
+.icon-remove:before {
+  content: "\f00d";
+}
+.icon-times:before {
+  content: "\f00d";
+}
+.icon-caret-down:before {
+  content: "\f0d7";
+}
+.icon-desktop:before {
+  content: "\f108";
+}
+.icon-microphone:before {
+  content: "\f130";
+}
+.icon-microphone-slash:before {
+  content: "\f131";
+}
+.icon-file-text:before {
+  content: "\f15c";
+}
+.icon-paper-plane:before {
+  content: "\f1d8";
+}
+.icon-send:before {
+  content: "\f1d8";
+}
+.icon-clone:before {
+  content: "\f24d";
+}
+.icon-cross:before {
+  content: "\ea0f";
+}
+.icon-checkbox-checked:before {
+  content: "\ea52";
+}
+.icon-checkbox-unchecked:before {
+  content: "\ea53";
+}

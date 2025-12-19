@@ -1,0 +1,18 @@
+html,
+body {
+  height: 100%;
+}
+
+body {
+  padding:0px;
+  margin:0px;
+  /* background-color: #ecfafc; */
+}
+.btn-primary{
+  background-color: #6264a7;
+  border-color: #6264a7;
+}
+.btn-primary:hover{
+  background-color:#464775;
+  border-color: #464775;
+}
